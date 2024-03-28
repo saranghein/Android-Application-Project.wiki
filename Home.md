@@ -1,5 +1,5 @@
 ## 1주차 
-### 구현 사항
+### 👩‍💻 구현 사항
 + Google ML KIT를 사용해 이미지의 Text를 인식해 text를 화면에 나오도록 구현
 
 **1. 의존성 추가**
@@ -18,7 +18,7 @@ dependencies{
 🔗 [Reference for Google ML KIT](https://developers.google.com/ml-kit/vision/text-recognition/v2/android?hl=ko)
 
 ---
-### issue 해결사항
+### 📃 issue 해결사항
 **1. `import com.and.databinding.ActivityMainBinding` 에서 ```unresolved reference : databinding```발생**
 > + **build.gradle 파일에 databinding 추가 필요**
 
@@ -55,6 +55,7 @@ dependencies{
 > d. 실행한 Amulator의 Settings -> Storage -> SDCARD -> Pictures -> Menu -> Android SDK built for x86<br>
 > e. 사진 선택 후 -> Move to ... -> Downloads > > a. Run App을 한 후 <br>
 
-### 2주차 구현 사항
+---
+### 🪧 2주차 구현 계획
 + 카메라를 통한 text 인식 구현 
 + 사용할 알약 관련 api 찾아보기 
