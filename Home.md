@@ -1,3 +1,30 @@
+# 프로젝트 개요
+
+MLkit text recognition을 이용한 약 인식과 복용 약 관리 앱 개발
+
+## 사용 기술
++ Kotlin
++ Google MLkit
++ recycler viewer
++ image cropper
++ kakao API
++ jsoup
+
+## 회고록
+- [[🧾 1주차 회고록|🧾 1주차 회고록]]
+<!--
+<details>
+<summary>📝 1주차 주간 회고</summary>
+<div markdown="1">
+
+- [[🧾 WEEK 1 팀 회고록|🧾-WEEK-1-팀-회고록]]
+- [[👨🏻‍💻 WEEK 1 개인 회고록 |👨🏻‍💻-WEEK-1-개인-회고록]]
+
+
+</div>
+</details>
+-->
+
 ## 1주차 
 ### 👩‍💻 구현 사항
 + Google ML KIT를 사용해 이미지의 Text를 인식해 text를 화면에 나오도록 구현
